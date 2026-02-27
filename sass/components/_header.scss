@@ -1,0 +1,71 @@
+.header {
+    border-bottom: 1px solid #ECECEC;
+
+    &__inner {
+        @include flex(space-between);
+        height: 80px;
+    }
+}
+
+.logo {
+    font-family: $font-logo;
+    font-weight: 700;
+    font-size: 26px;
+    margin-right: 93px;
+
+    &__accent {
+        color: $primary-blue;
+    }
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+
+    &__list {
+        @include flex($gap: 50px);
+    }
+
+    &__link {
+        font-weight: 500;
+        font-size: 14px;
+        letter-spacing: 0.02em;
+        padding: 32px 0;
+        position: relative;
+        @include transition(color);
+
+        &:hover {
+            color: $primary-blue;
+        }
+
+        &--current {
+            color: $primary-blue;
+
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: -1px;
+                left: 0;
+                width: 100%;
+                height: 4px;
+                background: $primary-blue;
+                border-radius: 2px;
+            }
+        }
+    }
+}
+
+.contacts {
+    @include flex($gap: 50px);
+
+    &__link {
+        color: $text-grey;
+        font-weight: 500;
+        font-size: 14px;
+        @include transition(color);
+
+        &:hover {
+            color: $primary-blue;
+        }
+    }
+}

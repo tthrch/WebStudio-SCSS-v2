@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebStudio - Студія</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <nav class="nav">
+          <a href="index.html" class="logo"
+            ><span class="logo__accent">Web</span>Studio</a
+          >
+          <ul class="nav__list">
+            <li>
+              <a href="index.html" class="nav__link nav__link--current"
+                >Студія</a
+              >
+            </li>
+            <li><a href="portfolio.html" class="nav__link">Портфоліо</a></li>
+            <li><a href="#" class="nav__link">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="contacts">
+          <a href="mailto:info@devstudio.com" class="contacts__link"
+            >info@devstudio.com</a
+          >
+          <a href="tel:+380961111111" class="contacts__link"
+            >+38 096 111 11 11</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1 class="hero__title">
+          <span class="hero__line hero__line--first">Ефективні рішення</span
+          ><br />
+          <span class="hero__line hero__line--second">для вашого бізнесу</span>
+        </h1>
+        <button class="hero__btn" data-modal-open>Замовити послугу</button>
+        <div class="backdrop is-hidden" data-modal>
+          <div class="modal">
+            <div class="modal__header">
+              <h2 class="modal__title">
+                Залиште свої дані, ми вам передзвонимо
+              </h2>
+              <button class="modal__close" data-modal-close>&times;</button>
+            </div>
+
+            <form class="form">
+              <label class="form__field">
+                <span class="form__field-label">Ім'я</span>
+                <input
+                  type="text"
+                  class="form__input form__input--name"
+                  placeholder="ваше ім'я"
+                />
+              </label>
+
+              <label class="form__field">
+                <span class="form__field-label">Телефон</span>
+                <input
+                  type="tel"
+                  class="form__input form__input--tel"
+                  placeholder="+380xxxxxxxxxx"
+                  pattern="\+380\d{9}"
+                  maxlength="13"
+                  required
+                />
+              </label>
+
+              <label class="form__field">
+                <span class="form__field-label">Пошта</span>
+                <input
+                  type="email"
+                  class="form__input form__input--email"
+                  name="email"
+                  placeholder="example@email.com"
+                />
+              </label>
+
+              <label class="form__field">
+                <span class="form__field-label">Коментар</span>
+                <textarea
+                  class="form__input form__input--textarea"
+                  name="comment"
+                  placeholder="Ваш коментар..."
+                  rows="4"
+                ></textarea>
+              </label>
+
+              <label class="form__agree">
+                <input type="checkbox" class="form__agree-checkbox" />
+                <span
+                  >Погоджуюся з розсилкою та приймаю
+                  <a href="#" class="form__agree-link">Умови договору</a></span
+                >
+              </label>
+              <button type="submit" class="form__submit">Відправити</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <ul class="features">
+            <li>
+              <div class="features__icon">
+                <img src="images/satellite.png" alt="Супутник" />
+              </div>
+              <h3 class="features__title">Увага до деталей</h3>
+              <p class="features__text">
+                Ідейні міркування, і навіть початок повсякденної роботи з
+                формування позиції.
+              </p>
+            </li>
+            <li>
+              <div class="features__icon">
+                <img src="images/clock.png" alt="Годинник" />
+              </div>
+              <h3 class="features__title">Пунктуальність</h3>
+              <p class="features__text">
+                Завдання організації, особливо рамки і місце навчання кадрів
+                тягне у себе.
+              </p>
+            </li>
+            <li>
+              <div class="features__icon">
+                <img src="images/laptop.png" alt="Ноутбук" />
+              </div>
+              <h3 class="features__title">Планування</h3>
+              <p class="features__text">
+                Так само консультація з широким активом значною мірою зумовлює.
+              </p>
+            </li>
+            <li>
+              <div class="features__icon">
+                <img src="images/astronaut.png" alt="Космонавт" />
+              </div>
+              <h3 class="features__title">Сучасні технології</h3>
+              <p class="features__text">
+                Значимість цих проблем настільки очевидна, що реалізація
+                планових завдань.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="works">
+        <div class="container">
+          <h2 class="section__title">Чим ми займаємося</h2>
+
+          <div class="works__grid">
+            <div class="works__item">
+              <img src="images/laptop-color.webp" alt="Цифровий простір" />
+              <div class="works__overlay">
+                <span class="works__overlay-text">ДЕСКТОПНІ ДОДАТКИ</span>
+              </div>
+            </div>
+
+            <div class="works__item">
+              <img src="images/graphics.webp" alt="Цифровий простір" />
+              <div class="works__overlay">
+                <span class="works__overlay-text">МОБІЛЬНІ ДОДАТКИ</span>
+              </div>
+            </div>
+
+            <div class="works__item">
+              <img src="images/workplace.webp" alt="Цифровий простір" />
+              <div class="works__overlay">
+                <span class="works__overlay-text">ДИЗАЙНЕРСЬКІ РІШЕННЯ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="team">
+        <div class="container">
+          <h2 class="section__title">Наша команда</h2>
+          <div class="team__grid">
+            <div class="team__card">
+              <img src="images/manWithLaptop.webp" alt="Ігор Дем'яненко" />
+              <h3 class="team__name">Ігор Дем'яненко</h3>
+              <p class="team__role">Product Designer</p>
+              <ul class="socials">
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/instagram.png" alt="Instagram"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/twitter.png" alt="Twitter"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/facebook.png" alt="Facebook"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/in.png" alt="LinkedIn"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+            <div class="team__card">
+              <img src="images/woman.webp" alt="Ольга Рєпіна" />
+              <h3 class="team__name">Ольга Рєпіна</h3>
+              <p class="team__role">Frontend Developer</p>
+              <ul class="socials">
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/instagram.png" alt="Instagram"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/twitter.png" alt="Twitter"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/facebook.png" alt="Facebook"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/in.png" alt="LinkedIn"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+            <div class="team__card">
+              <img src="images/man.webp" alt="Микола Тарасов" />
+              <h3 class="team__name">Микола Тарасов</h3>
+              <p class="team__role">Marketing</p>
+              <ul class="socials">
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/instagram.png" alt="Instagram"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/twitter.png" alt="Twitter"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/facebook.png" alt="Facebook"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/in.png" alt="LinkedIn"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+            <div class="team__card">
+              <img src="images/manWithGlasses.webp" alt="Михайло Єрмаков" />
+              <h3 class="team__name">Михайло Єрмаков</h3>
+              <p class="team__role">UI Designer</p>
+              <ul class="socials">
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/instagram.png" alt="Instagram"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/twitter.png" alt="Twitter"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/facebook.png" alt="Facebook"
+                  /></a>
+                </li>
+                <li class="socials__item">
+                  <a href="" class="socials__link"
+                    ><img src="./images/in.png" alt="LinkedIn"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section__title">Постійні клієнти</h2>
+
+          <ul class="clients__list">
+            <li class="clients__item">
+              <img src="./images/сlient.png" alt="Client 1" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/сlient2.png" alt="Client 2" />
+            </li>
+            <li class="clients__item"></li>
+            <li class="clients__item">
+              <img src="./images/сlient3.png" alt="Client 3" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/client4.png" alt="Client 4" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/сlient5.png" alt="Client 5" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/сlient6.png" alt="Client 6" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/сlient.png" alt="Client 1" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/сlient2.png" alt="Client 2" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/сlient3.png" alt="Client 3" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/client4.png" alt="Client 4" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/сlient5.png" alt="Client 5" />
+            </li>
+            <li class="clients__item">
+              <img src="./images/сlient6.png" alt="Client 6" />
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__address-side">
+          <a href="index.html" class="logo logo--footer"
+            ><span class="logo__accent">Web</span>Studio</a
+          >
+          <address class="address">
+            <ul class="address__list">
+              <li class="address__item">
+                <span class="address__text"
+                  >м. Київ, пр-т Лесі Українки, 26</span
+                >
+              </li>
+              <li class="address__item">
+                <a href="mailto:info@devstudio.com" class="footer__link"
+                  >info@devstudio.com</a
+                >
+              </li>
+              <li class="address__item">
+                <a href="tel:+380961111111" class="footer__link"
+                  >+38 096 111 11 11</a
+                >
+              </li>
+            </ul>
+          </address>
+        </div>
+        <div class="footer__socials">
+          <p class="footer__heading">Приєднуйтесь</p>
+          <div class="social-bar">
+            <a href="#" class="footer__social-btn"
+              ><img src="./images/instagram.png" alt="instagram"
+            /></a>
+            <a href="#" class="footer__social-btn"
+              ><img src="./images/twitter.png" alt="twitter"
+            /></a>
+            <a href="#" class="footer__social-btn"
+              ><img src="./images/facebook.png" alt="facebook"
+            /></a>
+            <a href="#" class="footer__social-btn"
+              ><img src="./images/in.png" alt="in"
+            /></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__subscribe">
+        <p class="footer__heading">Підпишіться на розсилку</p>
+        <form class="subscribe__form">
+          <input
+            type="email"
+            name="email"
+            placeholder="E-mail"
+            class="subscribe__input"
+          />
+          <button type="submit" class="subscribe__btn">Підписатися</button>
+        </form>
+      </div>
+    </footer>
+    <script src="modal.js"></script>
+  </body>
+</html>
